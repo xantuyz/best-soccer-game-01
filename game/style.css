@@ -1,0 +1,31 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #101d2b;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  display: block;
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  touch-action: none;
+  cursor: crosshair;
+  background: #101d2b;
+}
+#game:focus-visible {
+  outline: 3px solid #ff914d;
+  outline-offset: 2px;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
